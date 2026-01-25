@@ -1,4 +1,4 @@
-package com.auth.Login_Authenticator;
+package com.login.authenticator;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

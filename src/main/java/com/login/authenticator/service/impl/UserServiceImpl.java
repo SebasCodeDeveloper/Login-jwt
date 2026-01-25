@@ -1,9 +1,9 @@
-package com.auth.Login_Authenticator.service.impl;
+package com.login.authenticator.service.impl;
 
-import com.auth.Login_Authenticator.entity.User;
-import com.auth.Login_Authenticator.model.LoginDto;
-import com.auth.Login_Authenticator.repository.UserRepository;
-import com.auth.Login_Authenticator.service.UserService;
+import com.login.authenticator.entity.User;
+import com.login.authenticator.model.LoginDto;
+import com.login.authenticator.repository.UserRepository;
+import com.login.authenticator.service.UserService;
 import org.springframework.stereotype.Service;
 
 import java.util.Optional;

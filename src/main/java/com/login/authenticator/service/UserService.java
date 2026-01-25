@@ -1,6 +1,6 @@
-package com.auth.Login_Authenticator.service;
+package com.login.authenticator.service;
 
-import com.auth.Login_Authenticator.model.LoginDto;
+import com.login.authenticator.model.LoginDto;
 
 public interface UserService {
 

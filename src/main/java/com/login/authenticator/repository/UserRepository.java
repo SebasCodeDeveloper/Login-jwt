@@ -1,6 +1,6 @@
-package com.auth.Login_Authenticator.repository;
+package com.login.authenticator.repository;
 
-import com.auth.Login_Authenticator.entity.User;
+import com.login.authenticator.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

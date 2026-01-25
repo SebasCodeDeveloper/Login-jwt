@@ -1,4 +1,4 @@
-package com.auth.Login_Authenticator.model;
+package com.login.authenticator.model;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

@@ -1,4 +1,4 @@
-package com.auth.Login_Authenticator.entity;
+package com.login.authenticator.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;

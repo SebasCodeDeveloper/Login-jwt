@@ -1,7 +1,7 @@
-package com.auth.Login_Authenticator.controller;
+package com.login.authenticator.controller;
 
-import com.auth.Login_Authenticator.model.LoginDto;
-import com.auth.Login_Authenticator.service.UserService;
+import com.login.authenticator.model.LoginDto;
+import com.login.authenticator.service.UserService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
