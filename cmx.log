@@ -58094,3 +58094,58 @@ java.lang.NullPointerException: Cannot invoke "com.github.javaparser.ast.stmt.Bl
 2025-12-13 02:22:03.043 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Destroying context: MT: [scan-status@tcp://localhost:64291]
 2025-12-13 02:22:03.052 [Thread-2759] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqProxy - ZmqProxy [scan-status]: Finished proxy
 2025-12-13 02:22:03.894 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Stopped listener: MT: [scan-status@tcp://localhost:64291]
+2025-12-13 03:56:38.322 [Thread-74] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqProxy - ZmqProxy [scan-status]: Starting proxy
+2025-12-13 03:56:38.322 [Thread-75] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker started
+2025-12-13 03:56:38.324 [Thread-72] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Started listener: MT: [scan-status@tcp://localhost:51875]
+2025-12-13 03:56:42.445 [Thread-72] INFO  [] com.acellere.corona.cmx.messaging.zmq.ZmqRequestor - Connected to: [scan-reqt-plugin@tcp://localhost:58477]
+2025-12-13 03:57:56.659 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.ZmqRequestor - Disposed: [scan-reqt-plugin@tcp://localhost:58477]
+2025-12-13 03:57:56.659 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Stopping listener: MT: [scan-status@tcp://localhost:51875]
+2025-12-13 03:57:57.494 [Thread-75] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker Exiting
+2025-12-13 03:57:57.494 [Thread-75] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker Finished
+2025-12-13 03:57:57.495 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Destroying context: MT: [scan-status@tcp://localhost:51875]
+2025-12-13 03:57:57.498 [Thread-74] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqProxy - ZmqProxy [scan-status]: Finished proxy
+2025-12-13 03:57:57.503 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Stopped listener: MT: [scan-status@tcp://localhost:51875]
+2025-12-13 04:01:03.257 [Thread-74] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqProxy - ZmqProxy [scan-status]: Starting proxy
+2025-12-13 04:01:03.259 [Thread-75] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker started
+2025-12-13 04:01:03.259 [Thread-72] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Started listener: MT: [scan-status@tcp://localhost:56285]
+2025-12-13 04:01:07.510 [Thread-72] INFO  [] com.acellere.corona.cmx.messaging.zmq.ZmqRequestor - Connected to: [scan-reqt-plugin@tcp://localhost:63169]
+2025-12-13 04:09:50.569 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.ZmqRequestor - Disposed: [scan-reqt-plugin@tcp://localhost:63169]
+2025-12-13 04:09:50.569 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Stopping listener: MT: [scan-status@tcp://localhost:56285]
+2025-12-13 04:09:51.029 [Thread-75] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker Exiting
+2025-12-13 04:09:51.029 [Thread-75] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker Finished
+2025-12-13 04:09:51.029 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Destroying context: MT: [scan-status@tcp://localhost:56285]
+2025-12-13 04:09:51.029 [Thread-74] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqProxy - ZmqProxy [scan-status]: Finished proxy
+2025-12-13 04:09:51.031 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Stopped listener: MT: [scan-status@tcp://localhost:56285]
+2025-12-13 04:09:52.757 [Thread-82] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqProxy - ZmqProxy [scan-status]: Starting proxy
+2025-12-13 04:09:52.759 [Thread-80] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Started listener: MT: [scan-status@tcp://localhost:57271]
+2025-12-13 04:09:52.759 [Thread-83] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker started
+2025-12-13 04:09:54.706 [Thread-80] INFO  [] com.acellere.corona.cmx.messaging.zmq.ZmqRequestor - Connected to: [scan-reqt-plugin@tcp://localhost:57041]
+2025-12-13 04:18:34.207 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.ZmqRequestor - Disposed: [scan-reqt-plugin@tcp://localhost:57041]
+2025-12-13 04:18:34.207 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Stopping listener: MT: [scan-status@tcp://localhost:57271]
+2025-12-13 04:18:34.467 [Thread-83] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker Exiting
+2025-12-13 04:18:34.467 [Thread-83] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker Finished
+2025-12-13 04:18:34.467 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Destroying context: MT: [scan-status@tcp://localhost:57271]
+2025-12-13 04:18:34.469 [Thread-82] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqProxy - ZmqProxy [scan-status]: Finished proxy
+2025-12-13 04:18:34.470 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Stopped listener: MT: [scan-status@tcp://localhost:57271]
+2025-12-13 04:18:36.050 [Thread-86] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqProxy - ZmqProxy [scan-status]: Starting proxy
+2025-12-13 04:18:36.051 [Thread-84] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Started listener: MT: [scan-status@tcp://localhost:51972]
+2025-12-13 04:18:36.051 [Thread-87] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker started
+2025-12-13 04:18:37.991 [Thread-84] INFO  [] com.acellere.corona.cmx.messaging.zmq.ZmqRequestor - Connected to: [scan-reqt-plugin@tcp://localhost:55573]
+2025-12-13 04:18:52.331 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.ZmqRequestor - Disposed: [scan-reqt-plugin@tcp://localhost:55573]
+2025-12-13 04:18:52.331 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Stopping listener: MT: [scan-status@tcp://localhost:51972]
+2025-12-13 04:18:53.085 [Thread-87] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker Exiting
+2025-12-13 04:18:53.085 [Thread-87] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker Finished
+2025-12-13 04:18:53.087 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Destroying context: MT: [scan-status@tcp://localhost:51972]
+2025-12-13 04:18:53.087 [Thread-86] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqProxy - ZmqProxy [scan-status]: Finished proxy
+2025-12-13 04:18:53.093 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Stopped listener: MT: [scan-status@tcp://localhost:51972]
+2025-12-13 05:26:06.908 [Thread-30] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqProxy - ZmqProxy [scan-status]: Starting proxy
+2025-12-13 05:26:06.910 [Thread-31] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker started
+2025-12-13 05:26:06.912 [Thread-28] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Started listener: MT: [scan-status@tcp://localhost:62546]
+2025-12-13 05:26:23.528 [Thread-28] INFO  [] com.acellere.corona.cmx.messaging.zmq.ZmqRequestor - Connected to: [scan-reqt-plugin@tcp://localhost:52144]
+2025-12-13 05:35:26.935 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.ZmqRequestor - Disposed: [scan-reqt-plugin@tcp://localhost:52144]
+2025-12-13 05:35:26.936 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Stopping listener: MT: [scan-status@tcp://localhost:62546]
+2025-12-13 05:35:27.049 [Thread-31] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker Exiting
+2025-12-13 05:35:27.049 [Thread-31] INFO  [scan-status] com.acellere.corona.cmx.messaging.zmq.mt.ServerWorker - ServerWorker [name=scan-status]: Server worker Finished
+2025-12-13 05:35:27.049 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Destroying context: MT: [scan-status@tcp://localhost:62546]
+2025-12-13 05:35:27.049 [Thread-30] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqProxy - ZmqProxy [scan-status]: Finished proxy
+2025-12-13 05:35:27.049 [AWT-EventQueue-0] INFO  [] com.acellere.corona.cmx.messaging.zmq.mt.ZmqListenerMT - Stopped listener: MT: [scan-status@tcp://localhost:62546]
