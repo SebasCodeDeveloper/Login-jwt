@@ -4,67 +4,54 @@ import com.login.authenticator.entity.User;
 import com.login.authenticator.model.LoginDto;
 import com.login.authenticator.repository.UserRepository;
 import com.login.authenticator.service.UserService;
+import org.springframework.security.crypto.password.PasswordEncoder; // Asegúrate de tener esta importación
 import org.springframework.stereotype.Service;
 
 import java.util.Optional;
 
-/**
- * Implementación del servicio de usuarios.
- * <p>
- * Contiene la lógica de negocio relacionada con
- * la creación y validación de usuarios.
- */
 @Service
 public class UserServiceImpl implements UserService {
-    /*
-     * Repositorio para el acceso a datos de usuario
-     */
-    private final UserRepository userRepository;
 
-    /*
-     * inyeccion de dependecias por constructos.
-     *
-     * @param userRepository repositorio de usuarios
-     */
-    public UserServiceImpl(UserRepository userRepository) {
+    private final UserRepository userRepository;
+    private final PasswordEncoder passwordEncoder; // Agregado para AUTH-8
+
+    // Inyección por constructor respetando tu estilo
+    public UserServiceImpl(UserRepository userRepository, PasswordEncoder passwordEncoder) {
         this.userRepository = userRepository;
+        this.passwordEncoder = passwordEncoder;
     }
 
-    /*
-     * Crea un usuario nuevo
-     *
-     * Valida que el correo no este registrado
-     * Si el correo ya existe lanza una exception
-     *
-     * @param Rq ocjeto con la informacion del usuario
-     * @return LoginDto con los datos usuario cread
-     */
     @Override
     public LoginDto create(LoginDto rq) {
         /*
-         *  Busca un usuario con el mismo email
+         * Busca un usuario con el mismo email
          */
         Optional<User> usuarioExistente = userRepository.findByEmail(rq.getEmail());
 
-        //si el usuario ya existe, se detiene el proecso
-        if (!usuarioExistente.isEmpty()) {
+        // Si el usuario ya existe, se detiene el proceso
+        if (usuarioExistente.isPresent()) {
             throw new RuntimeException("Ya hay un usuario creado con este correo");
         }
-        //Crea entidad User y mapear datos desde el DTO
+
+        // Crea entidad User y mapear datos desde el DTO
         User user = new User();
         user.setName(rq.getName());
         user.setEmail(rq.getEmail());
-        user.setPassword(rq.getPassword());
-        //Guarda el usuario en la bese de datos
+
+        // --- CAMBIO PARA AUTH-8 ---
+        // Encriptamos el password que viene en el DTO antes de setearlo en la entidad
+        String passwordEncriptada = passwordEncoder.encode(rq.getPassword());
+        user.setPassword(passwordEncriptada);
+        // --------------------------
+
+        // Guarda el usuario en la base de datos
         User userSaved = userRepository.save(user);
 
-        //Crea el DTO de respuesta
+        // Crea el DTO de respuesta
         LoginDto userDto = new LoginDto();
         userDto.setName(userSaved.getName());
         userDto.setEmail(userSaved.getEmail());
-        userDto.setPassword(userSaved.getPassword());
 
         return userDto;
     }
-
 }
