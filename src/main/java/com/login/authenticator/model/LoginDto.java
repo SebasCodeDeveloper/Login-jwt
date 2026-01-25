@@ -36,7 +36,8 @@ public class LoginDto {
      * Debe contener como minimo 6 caractes y no puiede ir basia
      */
     @NotBlank(message = "Este campo es obligatorio")
-    @Size(min = 6, max = 6, message = "La contraseña debe tener minimo 6 caracteres")
+    @Size(min = 6, max = 20, message = "La contraseña debe tener entre 6 y 20 caracteres")
     private String password;
 
+    // En com.login.authenticator.model o .dto
 }
