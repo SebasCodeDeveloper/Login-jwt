@@ -30,6 +30,7 @@ public class JwtAuthFilter extends OncePerRequestFilter {
     @Autowired
     private UserDetailsService userDetailsService;
 
+
     /**
      * Método principal del filtro que valida el token JWT y autentica al usuario en el contexto de seguridad.
      *

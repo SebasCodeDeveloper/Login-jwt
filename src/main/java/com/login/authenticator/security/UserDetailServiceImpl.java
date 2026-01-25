@@ -12,6 +12,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.Collections;
 
+
 /**
  * Implementación de UserDetailsService para la autenticación de usuarios.
  * Busca el usuario por email y construye un objeto UserDetails para Spring Security.

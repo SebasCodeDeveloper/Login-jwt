@@ -5,6 +5,7 @@ import org.springframework.context.annotation.Configuration;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 
+
 /**
  * Configuración para el codificador de contraseñas.
  * Proporciona un bean de PasswordEncoder utilizando BCrypt.
