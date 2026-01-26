@@ -1,16 +1,24 @@
 spring:
   application:
     name: Login-Authenticator
-  #conexion de base de datos
+
+  # Conexion de base de datos
   datasource:
     url: jdbc:mysql://localhost:3306/login_auth
     username: root
     password:
     driver-class-name: com.mysql.cj.jdbc.Driver
-  #actualizacionde los datos automaticos
+
+  # Actualizacion de los datos automaticos
   jpa:
     hibernate:
       ddl-auto: update
     show-sql: true
+
 server:
   port: 8081
+
+# Configuración de JWT (Solo letras y números - 64 caracteres)
+jwt:
+  secret: "Ab12Cd34Ef56Gh78Ij90Kl12Mn34Op56Qr78St90Uv12Wx34Yz56Ab12Cd34Ef56"
+  expiration: 86400000
